@@ -1,0 +1,10 @@
+# .NET
+Bookstore/bin/
+Bookstore/obj/
+
+# React
+bookstore-react/node_modules/
+bookstore-react/dist/
+
+# misc
+.DS_Store
